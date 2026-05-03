@@ -1,0 +1,20 @@
+import random
+print("Welcome to Rock-Paper-Scissors game")
+options=("rock","paper","scissors")
+player=input("Enter your choice: ")
+computer=random.choice(options)
+while player not in options:
+  print("Invalid choice")
+  player=input("Enter your choice: ")
+print("Player choice is: ",player)  
+print("Computer choice is: ",computer)
+if(player=="rock" and computer=="scissors"):
+  print("Congratulations 🎉you won")
+elif(player==computer):
+  print("It is a tie")  
+elif(player=="paper" and computer=="rock"):
+  print("Congratulations 🎉you won")
+elif(player=="scissors" and computer=="paper"):
+  print("Congratulations 🎉you won")
+else:
+  print("You lost this game")  
